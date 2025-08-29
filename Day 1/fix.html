@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.fixed-box {
+  position:fixed;    /* Stays fixed relative to the viewport */
+  bottom: 20px;       /*20px from bottom of the screen*/
+  right: 20px;        /* 20px from right of the screen */
+  background-color: orange;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.content {
+  height: 2000px;     /* Just to enable scrolling */
+  background: linear-gradient(white, lightgray);
+}
+</style>
+</head>
+<body>
+
+<div class="content">
+  <h2>Scroll down the page 👇</h2>
+  <p>Keep scrolling...</p>
+</div>
+
+<div class="fixed-box">
+  I'm Fixed!
+</div>
+
+</body>
+</html>
